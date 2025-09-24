@@ -1,0 +1,70 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [80.9462, 26.8467]
+      },
+      "properties": {
+        "areaName": "Hazratganj Market",
+        "crimeType": "Chain Snatching",
+        "severity": 8,
+        "description": "High frequency of snatching incidents reported in the evenings."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [80.9499, 26.8534]
+      },
+      "properties": {
+        "areaName": "Sahara Ganj Mall Crossing",
+        "crimeType": "Theft",
+        "severity": 6,
+        "description": "Reports of pickpocketing and theft from vehicles are common."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [80.9167, 26.8333]
+      },
+      "properties": {
+        "areaName": "Charbagh Railway Station",
+        "crimeType": "Luggage Theft",
+        "severity": 9,
+        "description": "Organized groups targeting travelers' luggage, especially on crowded platforms."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [81.0221, 26.8841]
+      },
+      "properties": {
+        "areaName": "Gomti Nagar (Patrakarpuram)",
+        "crimeType": "Vehicle Break-in",
+        "severity": 7,
+        "description": "Numerous incidents of car window smashing and theft of valuables."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [80.9229, 26.8123]
+      },
+      "properties": {
+        "areaName": "Alambagh Bus Stand",
+        "crimeType": "Scam / Fraud",
+        "severity": 5,
+        "description": "Scammers targeting out-of-town visitors with fake tickets and other frauds."
+      }
+    }
+  ]
+}
