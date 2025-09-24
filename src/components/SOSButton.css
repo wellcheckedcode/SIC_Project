@@ -1,0 +1,13 @@
+.sos-button-container {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000;
+}
+
+.sos-button {
+  font-size: 18px;
+  padding: 12px 20px;
+  border-radius: 999px;
+}
+

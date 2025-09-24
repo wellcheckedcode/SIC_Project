@@ -1,9 +1,11 @@
 import React from 'react';
 import { MapContainer, TileLayer, GeoJSON } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
-import crimeData from '../crime-data.geojson';
+import crimeDataRaw from '../crime-data.geojson?raw';
 import L from 'leaflet'; // Import L for L.circleMarker
 import Routing from './Routing';
+
+const crimeData = JSON.parse(crimeDataRaw);
 
 const SafetyMap = () => {
   const mapCenter = [26.8467, 80.9462];
